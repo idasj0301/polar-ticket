@@ -1338,6 +1338,16 @@
   ],
   "news": [
     {
+      "d": "2026-11-29",
+      "co": "unknown",
+      "title": "荷兰美洲号于 2028-29 派遣两艘船前往南美",
+      "cat": "航线",
+      "imp": "med",
+      "desc": "荷美航线 (Holland America Line) 已宣布 2028-29 南美和南极洲航线。该季节从 2028 年 10 月到 2029 年 3 月，航行期为 15 至 32 天，由",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/11/holland-america-sending-two-ships-to-south-america-in-2028-29/"
+    },
+    {
       "d": "2026-11-26",
       "co": "unknown",
       "title": "冒险家在 Terra Nova 首次亮相之前启航前往南美洲",
@@ -2326,17 +2336,7 @@
       "desc": "远征邮轮网络引入了一个新的自愿框架，该框架评估六个负责任旅游地区的远征邮轮运营商，为旅行顾问提供更清晰的指导和",
       "src": "seatrade-cruise.com",
       "url": "https://www.seatrade-cruise.com/expedition-cruising/ecn-launches-industry-framework-for-responsible-expedition-cruising"
-    },
-    {
-      "d": "2026-09-29",
-      "co": "ponant",
-      "title": "APT提前发布2028年金伯利探险",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "Ponant 的 Le Jacques Cartier 将负责运营该航线。",
-      "src": "seatrade-cruise.com",
-      "url": "https://www.seatrade-cruise.com/marketing/apt-s-early-release-of-2028-kimberley-expeditions"
     }
   ],
-  "updated": "2026-11-29T06:41:24"
+  "updated": "2026-11-29T20:13:08"
 }
