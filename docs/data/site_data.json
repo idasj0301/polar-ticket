@@ -1338,6 +1338,16 @@
   ],
   "news": [
     {
+      "d": "2026-11-30",
+      "co": "aurora",
+      "title": "Iain McNeill Aurora Expeditions’ new CEO",
+      "cat": "行业动态",
+      "imp": "med",
+      "desc": "He has been with HX Expeditions for eight years.",
+      "src": "seatrade-cruise.com",
+      "url": "https://www.seatrade-cruise.com/people-opinions/iain-mcneill-aurora-expeditions-new-ceo"
+    },
+    {
       "d": "2026-11-29",
       "co": "unknown",
       "title": "荷兰美洲号于 2028-29 派遣两艘船前往南美",
@@ -2326,17 +2336,7 @@
       "desc": "探险游轮网络会议的开幕小组探讨了运营商如何解释探险体验、应对不断变化的旅客并确保旅游业惠及他们所前往的地方",
       "src": "seatrade-cruise.com",
       "url": "https://www.seatrade-cruise.com/expedition-cruising/expedition-cruise-leaders-address-capacity-technology-sustainability-pressures"
-    },
-    {
-      "d": "2026-09-30",
-      "co": "unknown",
-      "title": "ECN 推出负责任的探险巡航行业框架",
-      "cat": "新船/新设施",
-      "imp": "high",
-      "desc": "远征邮轮网络引入了一个新的自愿框架，该框架评估六个负责任旅游地区的远征邮轮运营商，为旅行顾问提供更清晰的指导和",
-      "src": "seatrade-cruise.com",
-      "url": "https://www.seatrade-cruise.com/expedition-cruising/ecn-launches-industry-framework-for-responsible-expedition-cruising"
     }
   ],
-  "updated": "2026-11-29T20:13:08"
+  "updated": "2026-11-30T07:23:30"
 }
