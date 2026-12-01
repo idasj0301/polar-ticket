@@ -1338,6 +1338,66 @@
   ],
   "news": [
     {
+      "d": "2026-12-01",
+      "co": "aurora",
+      "title": "伊恩·麦克尼尔 (Iain McNeill) 被任命为极光探险公司 (Aurora Expeditions) 首席执行官",
+      "cat": "行业动态",
+      "imp": "med",
+      "desc": "Aurora Expeditions 任命伊恩·麦克尼尔 (Iain McNeill) 为其首席执行官 (CEO)。从 2027 年 1 月下旬开始，他将常驻位于澳大利亚悉尼的公司全球总部。麦克尼尔",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/11/iain-mcneill-named-aurora-expeditions-ceo/"
+    },
+    {
+      "d": "2026-12-01",
+      "co": "scenic",
+      "title": "Azipod 维修迫使南极洲日食景观取消",
+      "cat": "航线",
+      "imp": "med",
+      "desc": "由于布宜诺斯艾利斯的一家造船厂无法及时将 Eclipse 号停泊在干船坞以修复其中一艘，Scenic 被迫取消了 Eclipse 号于 2026 年 12 月 3 日前往南极洲和威德尔海的航行。",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/11/azipod-repair-forces-scenic-eclipse-antarctica-cancellation/"
+    },
+    {
+      "d": "2026-12-01",
+      "co": "lindblad",
+      "title": "Lindblad Expeditions 以 32 亿美元现金出售",
+      "cat": "行业动态",
+      "imp": "med",
+      "desc": "Lindblad Expeditions 今天宣布，它已达成一项最终协议，将被 Advance 收购，Advance 是一家私人家族企业，拥有并投资于全球范围内的众多公司。",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/11/lindblad-expeditions-sold-for-3-2-billion-in-cash-to-advance/"
+    },
+    {
+      "d": "2026-12-01",
+      "co": "g_adventures",
+      "title": "G Adventures 创始人挑战加勒比旅游业",
+      "cat": "行业动态",
+      "imp": "med",
+      "desc": "G Adventures 的创始人布鲁斯·潘·蒂普 (Bruce Poon Tip) 向加勒比地区的旅游业领导者发起挑战，要求他们设计旅游业，让每个目的地的居民都能享受到更多旅游业的价值。在加州发表讲话",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/11/g-adventures-founder-challenges-caribbean-tourism/"
+    },
+    {
+      "d": "2026-12-01",
+      "co": "hx",
+      "title": "HX 获得全船队可持续海鲜认证",
+      "cat": "纪录",
+      "imp": "high",
+      "desc": "HX Expeditions 宣布成为首家获得海洋管理委员会 (MSC) 和水产养殖管理委员会 (ASC) 监管链认证的探险游轮运营商",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/11/hx-achieves-fleet-wide-certification-for-sustainable-seafood/"
+    },
+    {
+      "d": "2026-12-01",
+      "co": "lindblad",
+      "title": "Lindblad Expeditions 将被 Advance 收购",
+      "cat": "行业动态",
+      "imp": "med",
+      "desc": "此次全现金交易使这家拥有八个品牌的公司的企业价值约为 3.2b 美元。",
+      "src": "seatrade-cruise.com",
+      "url": "https://www.seatrade-cruise.com/finance-legal-regulatory/lindblad-expecitions-to-be-acquired-by-advance"
+    },
+    {
       "d": "2026-11-30",
       "co": "aurora",
       "title": "Iain McNeill Aurora Expeditions’ new CEO",
@@ -2276,67 +2336,7 @@
       "desc": "HX Expeditions 结束了具有里程碑意义的北极邮轮季节，这在 HX 成立 130 周年之际具有特殊意义。本赛季包括： 31 次北极航行 HX 有史以来最高的 sui",
       "src": "cruiseindustrynews.com",
       "url": "https://cruiseindustrynews.com/cruise-news/2026/10/hx-closes-arctic-season-with-largest-ever-science-data-collection/"
-    },
-    {
-      "d": "2026-10-02",
-      "co": "oceanwide",
-      "title": "首艘泛海邮轮启航南极",
-      "cat": "纪录",
-      "imp": "high",
-      "desc": "普朗修斯号成为第一艘在泛海探险队在该地区的季节之前开始重新定位航行到南极洲的船只。在完成了北极的夏季计划后，探险队",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/10/first-oceanwide-ship-sets-sail-to-antarctica/"
-    },
-    {
-      "d": "2026-10-01",
-      "co": "ponant",
-      "title": "Ponant 与 Aviate 打包邮轮合作伙伴关系上线",
-      "cat": "新船/新设施",
-      "imp": "high",
-      "desc": "Ponant Travel Collection 推出，让英国代理商可以通过 Aviate 享受全套 Ponant Explorations 邮轮服务。",
-      "src": "seatrade-cruise.com",
-      "url": "https://www.seatrade-cruise.com/marketing/ponant-aviate-packaged-cruise-partnership-goes-live"
-    },
-    {
-      "d": "2026-09-30",
-      "co": "unknown",
-      "title": "UnCruise 开放 2027 年冬季 28 年墨西哥远征游轮预订",
-      "cat": "航线",
-      "imp": "med",
-      "desc": "UnCruise Adventures 已开放预订 2027 年和 2028 年在墨西哥加利福尼亚湾巴哈 (Baja) 的探险行程。这两条行程均由可容纳 66 位乘客的 Safari Voyager 号航行。",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/09/uncruise-opens-bookings-for-winter-2027-28-expedition-cruises-in-mexico/"
-    },
-    {
-      "d": "2026-09-30",
-      "co": "hx",
-      "title": "Hurtigruten CCO：创纪录的 2026 年“从未松懈”",
-      "cat": "纪录",
-      "imp": "high",
-      "desc": "海达路德首席商务官 (CCO) 伊恩·鲍威尔 (Iain Powell) 强调了该公司 2026 年的强劲业绩，并表示今年开局“异常出色”。业务更新已提供",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/09/hurtigruten-cco-record-2026-hasnt-let-up/"
-    },
-    {
-      "d": "2026-09-30",
-      "co": "antarctica21",
-      "title": "Antarctica21 Expands USA & Canada Trade Support Team",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "Antarctica21 宣布扩大其致力于美国和加拿大贸易的商业团队，加强其对该地区的承诺。 “北美一直是一个重要的地区，因此",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/09/antarctica21-expands-usa-canada-trade-support-team/"
-    },
-    {
-      "d": "2026-09-30",
-      "co": "unknown",
-      "title": "远征邮轮领导者应对容量、技术和可持续性压力",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "探险游轮网络会议的开幕小组探讨了运营商如何解释探险体验、应对不断变化的旅客并确保旅游业惠及他们所前往的地方",
-      "src": "seatrade-cruise.com",
-      "url": "https://www.seatrade-cruise.com/expedition-cruising/expedition-cruise-leaders-address-capacity-technology-sustainability-pressures"
     }
   ],
-  "updated": "2026-11-30T07:23:30"
+  "updated": "2026-12-01T01:33:33"
 }
