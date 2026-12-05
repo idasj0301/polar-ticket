@@ -1339,6 +1339,16 @@
   "news": [
     {
       "d": "2026-12-05",
+      "co": "poseidon",
+      "title": "Poseidon 推出 2028 年北极航程圣诞优惠 27%",
+      "cat": "促销",
+      "imp": "med",
+      "desc": "Poseidon Expeditions 宣布，在 2027 年 2 月 28 日之前预订 2028 年精选的北极和不列颠群岛探险活动可享受高达 27% 的折扣。旅行者还可以额外节省 5%",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/poseidon-offers-christmas-deal-of-27-off-2028-arctic-voyages/"
+    },
+    {
+      "d": "2026-12-05",
       "co": "hx",
       "title": "Hurtigruten Adds Glasgow Flights to 2027-28 UK Charter Program",
       "cat": "新船/新设施",
@@ -2326,17 +2336,7 @@
       "desc": "HX Expeditions 完成了有史以来最大规模的北极科学数据收集，其中包括数千名公民科学贡献和一项重大的人工智能鲸鱼探测试验。",
       "src": "seatrade-cruise.com",
       "url": "https://www.seatrade-cruise.com/expedition-cruising/hx-expeditions-records-26-491-science-contributions-in-arctic"
-    },
-    {
-      "d": "2026-10-08",
-      "co": "unknown",
-      "title": "加拿大探险公司 (Adventure Canada) 推出 2028 年探险探险系列",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "加拿大探险公司 (Adventure Canada) 宣布将扩大其 2028 年探险项目组合，新增穿越加拿大北极、北欧和南极洲的旅程。该系列推出了新的东门",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/10/adventure-canada-unveils-expanded-2028-expedition-collection/"
     }
   ],
-  "updated": "2026-12-05T06:58:28"
+  "updated": "2026-12-05T20:09:14"
 }
