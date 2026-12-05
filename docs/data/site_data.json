@@ -1338,6 +1338,36 @@
   ],
   "news": [
     {
+      "d": "2026-12-05",
+      "co": "hx",
+      "title": "Hurtigruten Adds Glasgow Flights to 2027-28 UK Charter Program",
+      "cat": "新船/新设施",
+      "imp": "high",
+      "desc": "Hurtigruten has launched its 2027-28 UK charter program, introducing direct flights from Glasgow. Available to book from December 1, 2026, the program",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/hurtigruten-adds-glasgow-flights-to-2027-28-uk-charter-program/"
+    },
+    {
+      "d": "2026-12-05",
+      "co": "hapag_lloyd",
+      "title": "Europa 2 to Welcome Actor Heiner Lauterbach for 2027 Pacific Cruise",
+      "cat": "航线",
+      "imp": "med",
+      "desc": "Actor Heiner Lauterbach will participate in a talk show during a Pacific cruise on the Europa 2 in spring 2027, according to a press release from Hapa",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/europa-2-to-welcome-actor-heiner-lauterbach-for-2027-pacific-cruise/"
+    },
+    {
+      "d": "2026-12-05",
+      "co": "oceanwide",
+      "title": "Oceanwide unveils new Greenland routes For Arctic 2028",
+      "cat": "航线",
+      "imp": "med",
+      "desc": "Alongside new South and West Greenland voyages, a one-off expedition will attempt to reach a new farthest-north position in the Arctic pack ice.",
+      "src": "seatrade-cruise.com",
+      "url": "https://www.seatrade-cruise.com/expedition-cruising/oceanwide-unveils-new-greenland-routes-for-arctic-2028"
+    },
+    {
       "d": "2026-12-04",
       "co": "polar_latitudes",
       "title": "Polar Latitudes Expeditions Announces Antarctica 2028-29 Season",
@@ -2306,37 +2336,7 @@
       "desc": "加拿大探险公司 (Adventure Canada) 宣布将扩大其 2028 年探险项目组合，新增穿越加拿大北极、北欧和南极洲的旅程。该系列推出了新的东门",
       "src": "cruiseindustrynews.com",
       "url": "https://cruiseindustrynews.com/cruise-news/2026/10/adventure-canada-unveils-expanded-2028-expedition-collection/"
-    },
-    {
-      "d": "2026-10-08",
-      "co": "atlas",
-      "title": "Atlas Ocean 2028-29 南极洲德雷克飞行和航行计划加倍",
-      "cat": "航线",
-      "imp": "med",
-      "desc": "Atlas Ocean Voyages 公布了 2028-29 南极洲航季，从 2028 年 10 月到 2029 年 3 月期间将有 25 次探险活动。新航季将 Atlas 的 Drake Fly & Sail 计划扩大到 4 次。",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/10/atlas-ocean-doubles-drake-fly-sail-program-for-2028-29-antarctica/"
-    },
-    {
-      "d": "2026-10-07",
-      "co": "silversea",
-      "title": "银海邮轮推出 103 趟 2028-29 年新航次",
-      "cat": "航线",
-      "imp": "med",
-      "desc": "银海邮轮公布了 2028-29 年 Voyage Collection 的新航次，“让世界为您带来惊喜”。该计划从 2028 年 9 月至 2029 年 5 月，包括 103 个航程，横跨 219 个目的地",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/10/silversea-unveils-103-new-2028-29-sailings/"
-    },
-    {
-      "d": "2026-10-07",
-      "co": "silversea",
-      "title": "新 S.A.L.T.银海邮轮 2028/29 南美洲美食之旅",
-      "cat": "新船/新设施",
-      "imp": "high",
-      "desc": "另外值得注意的是：独特的卡努安岛目的地体验、美妙地点的新年前夜和狂欢节、新鲜的行程组合和首次拜访。",
-      "src": "seatrade-cruise.com",
-      "url": "https://www.seatrade-cruise.com/ports-destinations/new-s-a-l-t-culinary-voyages-s-america-in-silversea-s-2028-29"
     }
   ],
-  "updated": "2026-12-04T13:15:44"
+  "updated": "2026-12-05T06:58:28"
 }
