@@ -1338,6 +1338,26 @@
   ],
   "news": [
     {
+      "d": "2026-12-06",
+      "co": "hapag_lloyd",
+      "title": "赫伯罗特开放 2029 年计划的 119 条邮轮可供预订",
+      "cat": "航线",
+      "imp": "med",
+      "desc": "赫伯罗特邮轮公司已开放 2029 年计划的预订，其中包括由 5 艘船运营的 119 趟邮轮。从亚得里亚海的短途行程到环绕南端的宏伟路线",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/hapag-lloyd-opens-2029-programs-119-cruises-for-booking/"
+    },
+    {
+      "d": "2026-12-06",
+      "co": "unknown",
+      "title": "特拉诺瓦探险队开启南极季节",
+      "cat": "纪录",
+      "imp": "high",
+      "desc": "Terra Nova Expeditions 公司在一份新闻稿中表示，在阿根廷乌斯怀亚迎来了第一批登上 Terra Nova Adventurer 号的客人，拉开了该公司首个 2026/27 南极季节的序幕。",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/terra-nova-expeditions-opens-antarctic-season/"
+    },
+    {
       "d": "2026-12-05",
       "co": "poseidon",
       "title": "Poseidon 推出 2028 年北极航程圣诞优惠 27%",
@@ -2316,27 +2336,7 @@
       "desc": "公主邮轮宣布了 2028-29 年美洲计划，提供超过 250 个出发和度假航班，横跨北美洲、中美洲、南美洲、加勒比海、太平洋和南极洲。美国号",
       "src": "cruiseindustrynews.com",
       "url": "https://cruiseindustrynews.com/cruise-news/2026/10/princess-unveils-2028-29-americas-season-featuring-amazon/"
-    },
-    {
-      "d": "2026-10-12",
-      "co": "atlas",
-      "title": "Atlas Ocean Voyages 2028/29 季 Drake 航班和游轮班次增加了一倍",
-      "cat": "促销",
-      "imp": "med",
-      "desc": "Atlas Ocean Voyages 还提供前往南乔治亚岛和福克兰群岛的长途旅行。",
-      "src": "seatrade-cruise.com",
-      "url": "https://www.seatrade-cruise.com/expedition-cruising/atlas-ocean-voyages-doubles-drake-fly-cruise-departures-for-2028-29-season"
-    },
-    {
-      "d": "2026-10-09",
-      "co": "hx",
-      "title": "HX Expeditions 在北极记录了 26,491 项科学贡献",
-      "cat": "纪录",
-      "imp": "high",
-      "desc": "HX Expeditions 完成了有史以来最大规模的北极科学数据收集，其中包括数千名公民科学贡献和一项重大的人工智能鲸鱼探测试验。",
-      "src": "seatrade-cruise.com",
-      "url": "https://www.seatrade-cruise.com/expedition-cruising/hx-expeditions-records-26-491-science-contributions-in-arctic"
     }
   ],
-  "updated": "2026-12-06T06:48:52"
+  "updated": "2026-12-06T20:09:48"
 }
