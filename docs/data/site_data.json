@@ -1338,6 +1338,16 @@
   ],
   "news": [
     {
+      "d": "2026-12-10",
+      "co": "swan_hellenic",
+      "title": "皇家公主加入南乔治亚遗产信托织女星号航行",
+      "cat": "航线",
+      "imp": "med",
+      "desc": "Swan Hellenic 宣布，南乔治亚遗产信托基金会 (SGHT) 的赞助人殿下参加了南乔治亚岛探险活动，为该慈善机构揭开了两个保护里程碑。这",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/princess-royal-joins-south-georgia-heritage-trust-voyage-on-vega/"
+    },
+    {
       "d": "2026-12-08",
       "co": "oceanwide",
       "title": "Oceanwide Expeditions Names New CCO and Expedition Product Manager",
@@ -2326,17 +2336,7 @@
       "desc": "Swan Hellenic 与 SETI 研究所的科学家一起展开了“探索海上太空”航行，横跨太平洋、大西洋、北极和南极地区。",
       "src": "seatrade-cruise.com",
       "url": "https://www.seatrade-cruise.com/expedition-cruising/swan-hellenic-confirms-six-seti-cruises-for-2027"
-    },
-    {
-      "d": "2026-10-16",
-      "co": "swan_hellenic",
-      "title": "Swan Hellenic to Host SETI Experts for 2027 Explore Space at Sea",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "Swan Hellenic has announced details of its 2027 Explore Space at Sea Series, created in partnership with the SETI Institute, an organization searching",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/10/swan-hellenic-to-host-seti-experts-for-2027-explore-space-at-sea/"
     }
   ],
-  "updated": "2026-12-09T10:38:53"
+  "updated": "2026-12-10T02:42:08"
 }
