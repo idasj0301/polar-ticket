@@ -1338,6 +1338,26 @@
   ],
   "news": [
     {
+      "d": "2026-12-12",
+      "co": "unknown",
+      "title": "Celebrity Equinox Kicks Off Season in South America and Antarctica",
+      "cat": "行业动态",
+      "imp": "med",
+      "desc": "The Celebrity Equinox recently arrived in Argentina to kick off Celebrity Cruises’ 2026-27 season in South America, Patagonia and Antarctica. Having c",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/celebrity-equinox-kicks-off-season-in-south-america-and-antarctica/"
+    },
+    {
+      "d": "2026-12-12",
+      "co": "scenic",
+      "title": "Scenic Eclipse Enters Drydock in Rio de Janeiro",
+      "cat": "行业动态",
+      "imp": "med",
+      "desc": "The Scenic Eclipse entered drydock in Rio de Janeiro earlier this week for repairs to its propulsion system. Following the cancellation of its current",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/scenic-eclipse-enters-drydock-in-rio-de-janeiro/"
+    },
+    {
       "d": "2026-12-11",
       "co": "lindblad",
       "title": "Lindblad Appoints Camille Olivere as Chief Sales Officer",
@@ -2316,27 +2336,7 @@
       "desc": "这是在该股交易接近 52 周高点时发生的。",
       "src": "seatrade-cruise.com",
       "url": "https://www.seatrade-cruise.com/finance-legal-regulatory/sven-lindblad-sells-5-6m-in-lindblad-expeditions-stock"
-    },
-    {
-      "d": "2026-10-19",
-      "co": "lindblad",
-      "title": "Lindblad 将报告 2026 年第三季度财务业绩",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "Lindblad Expeditions Holdings 宣布将于 2026 年 11 月 3 日星期二开盘前公布 2026 年第三季度财务业绩。该公司还将举办音频会议",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/10/lindblad-to-report-2026-third-quarter-financial-results/"
-    },
-    {
-      "d": "2026-10-19",
-      "co": "lindblad",
-      "title": "Lindblad 将于 11 月 3 日公布第三季度财务业绩",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "当天计划与分析师进行电话会议。",
-      "src": "seatrade-cruise.com",
-      "url": "https://www.seatrade-cruise.com/finance-legal-regulatory/lindblad-to-report-third-quarter-financial-results-nov-3"
     }
   ],
-  "updated": "2026-12-11T05:36:15"
+  "updated": "2026-12-12T05:33:48"
 }
