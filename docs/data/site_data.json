@@ -1338,6 +1338,56 @@
   ],
   "news": [
     {
+      "d": "2026-12-14",
+      "co": "seabourn",
+      "title": "Seabourn’s Luxury Meets Exploration Event Offers 25% Savings",
+      "cat": "促销",
+      "imp": "med",
+      "desc": "Seabourn has announced its &#8220;Luxury Meets Exploration Event,&#8221; offering exclusive savings and benefits on select 2027 and 2028 ocean and exp",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/seabourns-luxury-meets-exploration-event-offers-25-savings/"
+    },
+    {
+      "d": "2026-12-14",
+      "co": "silversea",
+      "title": "Silversea Launches 2027 Wave Season Offer",
+      "cat": "新船/新设施",
+      "imp": "high",
+      "desc": "Silversea has launched its 2027 Wave Season offer, with savings of up to $7,000 per suite on approximately 850 voyages. The offer applies to new booki",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/silversea-launches-2027-wave-season-offer/"
+    },
+    {
+      "d": "2026-12-14",
+      "co": "unknown",
+      "title": "Terra Nova Opens Antarctica with a Ship It Didn’t Plan to Use",
+      "cat": "纪录",
+      "imp": "high",
+      "desc": "Terra Nova Expeditions planned to open its first Antarctica season with one ship, and it ended up opening it with a completely different one, though t",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/terra-nova-opens-antarctica-with-a-ship-it-didnt-plan-to-use/"
+    },
+    {
+      "d": "2026-12-14",
+      "co": "scenic",
+      "title": "Scenic Eclipse Undergoes Repairs in Rio de Janeiro",
+      "cat": "行业动态",
+      "imp": "med",
+      "desc": "Repairs to the Scenic Eclipse are progressing in Rio de Janeiro, according to an update shared by Scenic Cruises on Thursday. After its latest expedit",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/scenic-eclipse-undergoes-repairs-in-rio-de-janeiro/"
+    },
+    {
+      "d": "2026-12-14",
+      "co": "aurora",
+      "title": "New Aurora ANZ hire reports to APAC sales chief Steve McLaughlin",
+      "cat": "促销",
+      "imp": "med",
+      "desc": "The expedition cruise operator is strengthening its regional sales team.",
+      "src": "seatrade-cruise.com",
+      "url": "https://www.seatrade-cruise.com/people-opinions/new-aurora-anz-hire-reports-to-apac-sales-chief-steve-mclaughlin"
+    },
+    {
       "d": "2026-12-12",
       "co": "unknown",
       "title": "Celebrity Equinox Kicks Off Season in South America and Antarctica",
@@ -2286,57 +2336,7 @@
       "desc": "国家地理分辨率号最近完成了五年的服役，于 2021 年 9 月 30 日交付给 Lindblad Expeditions。它是 2020 年建造的国家地理 Enduran 的姐妹船",
       "src": "cruiseindustrynews.com",
       "url": "https://cruiseindustrynews.com/cruise-news/2026/10/national-geographic-resolution-five-years-of-service-for-lindblad/"
-    },
-    {
-      "d": "2026-10-21",
-      "co": "silversea",
-      "title": "银海南极洲季节在 55 南提供鸬鹚预览",
-      "cat": "促销",
-      "imp": "med",
-      "desc": "银海邮轮 2026-27 南极洲航季包括首次从乔治王岛出发的银奋号和从智利威廉姆斯港出发的银风号，游客将提前预览",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/10/silversea-antarctica-season-offers-cormorant-at-55-south-previews/"
-    },
-    {
-      "d": "2026-10-21",
-      "co": "seabourn",
-      "title": "世邦邮轮 (Seabourn) 推出地球与海洋烹饪理念",
-      "cat": "新船/新设施",
-      "imp": "high",
-      "desc": "世鹏宣布推出“地球与海洋”这一烹饪理念，将全球美食食材与目的地美食相结合。世邦说，这个哲学",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/10/seabourn-introduces-earth-ocean-culinary-philosophy/"
-    },
-    {
-      "d": "2026-10-21",
-      "co": "silversea",
-      "title": "安缦海上聘请 Ertan Vasvi 船长，延长加勒比季节",
-      "cat": "航线",
-      "imp": "med",
-      "desc": "他带来了世邦邮轮 (Seabourn) 和银海邮轮 (Silversea) 的经验，新宣布的航程对已经概述的 2027 年秋季航程进行了补充。",
-      "src": "seatrade-cruise.com",
-      "url": "https://www.seatrade-cruise.com/people-opinions/aman-at-sea-taps-capt-ertan-vasvi-extends-caribbean-season"
-    },
-    {
-      "d": "2026-10-21",
-      "co": "silversea",
-      "title": "银海邮轮以其全新的智利酒店门户开启南极季节",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "位于威廉姆斯港 55 South 的 Cormorant 号称是世界上最南端的酒店。",
-      "src": "seatrade-cruise.com",
-      "url": "https://www.seatrade-cruise.com/hotel-operations-entertainment/silversea-opens-antarctica-season-with-its-new-chile-hotel-gateway"
-    },
-    {
-      "d": "2026-10-20",
-      "co": "lindblad",
-      "title": "Sven Lindblad 出售 Lindblad Expeditions 股票 560 万美元",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "这是在该股交易接近 52 周高点时发生的。",
-      "src": "seatrade-cruise.com",
-      "url": "https://www.seatrade-cruise.com/finance-legal-regulatory/sven-lindblad-sells-5-6m-in-lindblad-expeditions-stock"
     }
   ],
-  "updated": "2026-12-13T04:08:10"
+  "updated": "2026-12-14T03:33:20"
 }
