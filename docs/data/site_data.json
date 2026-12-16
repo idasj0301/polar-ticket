@@ -1340,6 +1340,16 @@
     {
       "d": "2026-12-16",
       "co": "scenic",
+      "title": "Scenic Eclipse 将在马德林港恢复服务",
+      "cat": "航线",
+      "imp": "med",
+      "desc": "Scenic Cruises 在社交媒体更新中确认，Scenic Eclipse 将于 2026 年 12 月 18 日恢复其探险游轮服务，但航程将从马德林港出发，而不是从乌什出发",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/scenic-eclipse-to-resume-service-in-puerto-madryn/"
+    },
+    {
+      "d": "2026-12-16",
+      "co": "scenic",
       "title": "Scenic Eclipse’s Next Sailing to be Impacted by Technical Issues",
       "cat": "行业动态",
       "imp": "med",
@@ -2326,17 +2336,7 @@
       "desc": "通用燃料报告框架将有助于建立排放基线、跟踪一段时间内的发展情况并提高对温室气体排放的了解。",
       "src": "seatrade-cruise.com",
       "url": "https://www.seatrade-cruise.com/environmental-health/new-aeco-measures-to-strengthen-arctic-emissions-reporting"
-    },
-    {
-      "d": "2026-10-24",
-      "co": "lindblad",
-      "title": "Sven Lindblad 出售 Lindblad Expeditions 股票 860 万美元",
-      "cat": "促销",
-      "imp": "med",
-      "desc": "紧接着他出售了价值 560 万美元的股票。",
-      "src": "seatrade-cruise.com",
-      "url": "https://www.seatrade-cruise.com/finance-legal-regulatory/sven-lindblad-sells-8-6m-in-lindblad-expeditions-stock"
     }
   ],
-  "updated": "2026-12-16T05:45:23"
+  "updated": "2026-12-16T20:55:12"
 }
