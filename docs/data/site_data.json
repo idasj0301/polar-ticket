@@ -1339,6 +1339,16 @@
   "news": [
     {
       "d": "2026-12-18",
+      "co": "oceanwide",
+      "title": "Oceanwide Expeditions Going Back to Ross Sea in 2028-29",
+      "cat": "新船/新设施",
+      "imp": "high",
+      "desc": "Oceanwide Expeditions has launched its 2028-29 Antarctic season. Featuring a combination of new and returning itineraries, the season allows guests to",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/oceanwide-expeditions-going-back-to-ross-sea-in-2028-29/"
+    },
+    {
+      "d": "2026-12-18",
       "co": "atlas",
       "title": "阿特拉斯冒险家的船体颜色钢蓝色",
       "cat": "航线",
@@ -2326,17 +2336,7 @@
       "desc": "国家地理-林布拉德探险队宣布，著名登山家和慈善家彼得·希拉里 (Peter Hillary) 将参加 2027 年 5 月和 12 月的阿拉斯加和南极洲探险活动。",
       "src": "cruiseindustrynews.com",
       "url": "https://cruiseindustrynews.com/cruise-news/2026/10/peter-hillary-to-join-select-national-lindblad-expeditions/"
-    },
-    {
-      "d": "2026-10-26",
-      "co": "unknown",
-      "title": "北极船长将于 11 月在北极首次亮相之前交接",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "随着海试的推进、2027 年北极计划的形成以及早期预订的增加，Selar 的 Captain Arctic 即将于 11 月在毛里求斯进行交接。",
-      "src": "seatrade-cruise.com",
-      "url": "https://www.seatrade-cruise.com/expedition-cruising/captain-arctic-set-for-november-handover-ahead-of-arctic-debut"
     }
   ],
-  "updated": "2026-12-18T04:45:59"
+  "updated": "2026-12-18T17:33:07"
 }
