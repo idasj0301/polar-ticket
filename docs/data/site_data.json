@@ -1338,6 +1338,16 @@
   ],
   "news": [
     {
+      "d": "2026-12-18",
+      "co": "atlas",
+      "title": "阿特拉斯冒险家的船体颜色钢蓝色",
+      "cat": "航线",
+      "imp": "med",
+      "desc": "Atlas Ocean Voyages 推出钢蓝色作为 Atlas Adventurer 的标志性船体颜色。 “大海的颜色有一种固有的迷人之处，来自Mediterr的浓郁蓝色",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/steel-blue-for-hull-color-of-atlas-adventurer/"
+    },
+    {
       "d": "2026-12-16",
       "co": "scenic",
       "title": "Scenic Eclipse 将在马德林港恢复服务",
@@ -2326,17 +2336,7 @@
       "desc": "随着海试的推进、2027 年北极计划的形成以及早期预订的增加，Selar 的 Captain Arctic 即将于 11 月在毛里求斯进行交接。",
       "src": "seatrade-cruise.com",
       "url": "https://www.seatrade-cruise.com/expedition-cruising/captain-arctic-set-for-november-handover-ahead-of-arctic-debut"
-    },
-    {
-      "d": "2026-10-26",
-      "co": "unknown",
-      "title": "AECO 加强北极排放报告的新措施",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "通用燃料报告框架将有助于建立排放基线、跟踪一段时间内的发展情况并提高对温室气体排放的了解。",
-      "src": "seatrade-cruise.com",
-      "url": "https://www.seatrade-cruise.com/environmental-health/new-aeco-measures-to-strengthen-arctic-emissions-reporting"
     }
   ],
-  "updated": "2026-12-17T17:48:32"
+  "updated": "2026-12-18T04:45:59"
 }
