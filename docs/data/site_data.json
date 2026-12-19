@@ -1338,6 +1338,16 @@
   ],
   "news": [
     {
+      "d": "2026-12-19",
+      "co": "silversea",
+      "title": "AmaWaterways 任命 Rachel Woodward 为全球销售高级副总裁",
+      "cat": "促销",
+      "imp": "med",
+      "desc": "她带来了 Lindblad Expeditions、Silversea 和 Crystal 的经验。",
+      "src": "seatrade-cruise.com",
+      "url": "https://www.seatrade-cruise.com/people-opinions/amawaterways-appoints-rachel-woodward-as-svp-global-sales"
+    },
+    {
       "d": "2026-12-18",
       "co": "oceanwide",
       "title": "Oceanwide Expeditions Going Back to Ross Sea in 2028-29",
@@ -2326,17 +2336,7 @@
       "desc": "早期海上试验表明，24 小时内可节省超过 2% 至 5% 的燃油，而初步建模表明，在合适的条件下，节省的燃油甚至更高。",
       "src": "seatrade-cruise.com",
       "url": "https://www.seatrade-cruise.com/environmental-health/aurora-s-antarctic-trial-using-ai-powered-ocean-technology"
-    },
-    {
-      "d": "2026-10-26",
-      "co": "lindblad",
-      "title": "彼得·希拉里 (Peter Hillary) 将参加林德布拉德国家精选探险队",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "国家地理-林布拉德探险队宣布，著名登山家和慈善家彼得·希拉里 (Peter Hillary) 将参加 2027 年 5 月和 12 月的阿拉斯加和南极洲探险活动。",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/10/peter-hillary-to-join-select-national-lindblad-expeditions/"
     }
   ],
-  "updated": "2026-12-18T17:33:07"
+  "updated": "2026-12-19T04:38:01"
 }
