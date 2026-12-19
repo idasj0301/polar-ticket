@@ -1339,6 +1339,16 @@
   "news": [
     {
       "d": "2026-12-19",
+      "co": "hapag_lloyd",
+      "title": "赫伯罗特游轮 2027-28 波浪季开幕",
+      "cat": "航线",
+      "imp": "med",
+      "desc": "赫伯罗特游轮 (Hapag-Lloyd Cruises) 将于 2027-28 年精选航次开启波浪季。该邮轮公司在五个地区进行了 47 次航行：美洲和加勒比海、非洲和印度洋、南极洲",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/hapag-lloyd-cruises-opens-2027-28-wave-season/"
+    },
+    {
+      "d": "2026-12-19",
       "co": "silversea",
       "title": "AmaWaterways 任命 Rachel Woodward 为全球销售高级副总裁",
       "cat": "促销",
@@ -2326,17 +2336,7 @@
       "desc": "Swan Hellenic 宣布推出南极摄影计划，这是一项独特的长航程体验，共有 9 趟航班探索南极洲。每个航程仅限 10 名参与者，该计划结合了",
       "src": "cruiseindustrynews.com",
       "url": "https://cruiseindustrynews.com/cruise-news/2026/10/swan-hellenic-to-offer-2026-27-antarctic-photography-program/"
-    },
-    {
-      "d": "2026-10-27",
-      "co": "aurora",
-      "title": "Aurora 使用人工智能海洋技术进行南极试验",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "早期海上试验表明，24 小时内可节省超过 2% 至 5% 的燃油，而初步建模表明，在合适的条件下，节省的燃油甚至更高。",
-      "src": "seatrade-cruise.com",
-      "url": "https://www.seatrade-cruise.com/environmental-health/aurora-s-antarctic-trial-using-ai-powered-ocean-technology"
     }
   ],
-  "updated": "2026-12-19T04:38:01"
+  "updated": "2026-12-19T16:47:51"
 }
