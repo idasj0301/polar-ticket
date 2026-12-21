@@ -1338,6 +1338,26 @@
   ],
   "news": [
     {
+      "d": "2026-12-21",
+      "co": "atlas",
+      "title": "阿特拉斯海洋 2027 年文化探险活动嘉宾演讲嘉宾公布",
+      "cat": "航线",
+      "imp": "med",
+      "desc": "Atlas Ocean Voyages 宣布了 2027 年文化探险活动的特邀演讲嘉宾。演讲嘉宾拥有天文学、太空探索、植物学、地质学和区域文化等方面的专业知识",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/guest-speakers-announced-for-atlas-oceans-2027-cultural-expeditions/"
+    },
+    {
+      "d": "2026-12-21",
+      "co": "seabourn",
+      "title": "12 月主要游轮干船坞",
+      "cat": "行业动态",
+      "imp": "med",
+      "desc": "从日常维护和多周现代化改造到计划外推进维修，游轮行业新闻重点介绍了 2026 年 12 月进行的五个主要游轮干船坞。 Seabourn Encore Cr",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/key-cruise-ship-drydocks-in-december-5/"
+    },
+    {
       "d": "2026-12-20",
       "co": "seabourn",
       "title": "世邦邮轮开启 2029 年北极季 96 天极地航程",
@@ -2316,27 +2336,7 @@
       "desc": "Aurora Expeditions 宣布扩大与 CounterCurrent 的合作关系。在道格拉斯莫森号上对其人工智能驱动的海洋预报技术进行了南极试验之后",
       "src": "cruiseindustrynews.com",
       "url": "https://cruiseindustrynews.com/cruise-news/2026/10/aurora-adds-countercurrent-ai-navigation-system-to-all-3-ships/"
-    },
-    {
-      "d": "2026-10-30",
-      "co": "aurora",
-      "title": "奥罗拉（Aurora）：道格拉斯·莫森（Douglas Mawson）完成第一年的服务",
-      "cat": "纪录",
-      "imp": "high",
-      "desc": "Douglas Mawson 最近完成了 Aurora Expeditions 的第一年服务，并于 2025 年 9 月 9 日交付。该船由招商局重工在中国海门建造，",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/10/aurora-douglas-mawson-completes-first-year-of-service/"
-    },
-    {
-      "d": "2026-10-29",
-      "co": "ponant",
-      "title": "Ponant 在 2025 年可持续发展报告中强调废物回收收益",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "Ponant Explorations 发布了 2025 年可持续发展报告，强调了这一年在更加负责任的船上和岸上勘探方面取得的进展。该公司强调废物增加",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/10/ponant-highlights-waste-recovery-gains-in-2025-sustainability-report/"
     }
   ],
-  "updated": "2026-12-21T04:52:55"
+  "updated": "2026-12-21T20:56:56"
 }
