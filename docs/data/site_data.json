@@ -1338,6 +1338,16 @@
   ],
   "news": [
     {
+      "d": "2026-12-22",
+      "co": "quark",
+      "title": "Quark’s Explore More Event Brings up to 30% Off on Polar Expeditions",
+      "cat": "新船/新设施",
+      "imp": "high",
+      "desc": "Quark Expeditions has launched its Wave Season offer, offering savings on polar expeditions. Thanks to the Explore More Event, guests can save up to 3",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/quarks-explore-more-event-brings-up-to-30-off-on-polar-expeditions/"
+    },
+    {
       "d": "2026-12-21",
       "co": "atlas",
       "title": "阿特拉斯海洋 2027 年文化探险活动嘉宾演讲嘉宾公布",
@@ -2326,17 +2336,7 @@
       "desc": "Atlas Ocean Voyages 宣布其 2027 年 Epicurean Expeditions 客座厨师阵容新增两名新成员。厨师、餐厅老板兼美食网络冠军 Crista Luedtke 和《美食与美酒》特约编辑",
       "src": "cruiseindustrynews.com",
       "url": "https://cruiseindustrynews.com/cruise-news/2026/11/atlas-ocean-unveils-chef-lineup-for-2027-epicurean-expeditions/"
-    },
-    {
-      "d": "2026-10-31",
-      "co": "aurora",
-      "title": "Aurora 为所有 3 艘船添加了逆流人工智能导航系统",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "Aurora Expeditions 宣布扩大与 CounterCurrent 的合作关系。在道格拉斯莫森号上对其人工智能驱动的海洋预报技术进行了南极试验之后",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/10/aurora-adds-countercurrent-ai-navigation-system-to-all-3-ships/"
     }
   ],
-  "updated": "2026-12-22T06:08:11"
+  "updated": "2026-12-22T18:59:08"
 }
