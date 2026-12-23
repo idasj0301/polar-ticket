@@ -1339,6 +1339,36 @@
   "news": [
     {
       "d": "2026-12-23",
+      "co": "hx",
+      "title": "Hurtigruten 推出 2027 年波浪季优惠",
+      "cat": "新船/新设施",
+      "imp": "high",
+      "desc": "海达路德 (Hurtigruten) 启动了 2027 Wave 活动，在选定的挪威沿海航线上可节省高达 30% 的费用。该活动从 2026 年 12 月 17 日持续到 2027 年 3 月 1 日，旨在节省各种费用",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/hurtigruten-launches-2027-wave-season-offers/"
+    },
+    {
+      "d": "2026-12-23",
+      "co": "lindblad",
+      "title": "Lindblad 与 United Waterways 签署了 2 艘新探险船的包租协议",
+      "cat": "行业动态",
+      "imp": "med",
+      "desc": "Lindblad Expeditions 已与 United Waterways 签署了光船租赁协议，使其能够在其船队中增加两艘新的专用探险船。根据新闻稿，该合作伙伴关系",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/lindblad-inks-charter-deal-with-united-waterways-for-2-new-expedition-ships/"
+    },
+    {
+      "d": "2026-12-23",
+      "co": "aurora",
+      "title": "极光探险队 2027-28 年北极航行亮点",
+      "cat": "行业动态",
+      "imp": "med",
+      "desc": "随着人们对沉浸式、体验式旅行的兴趣持续增长，Aurora Expeditions 重点介绍了 2027 年和 2028 年的小型北极探险船阵容。航行以群岛为特色",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2026/12/aurora-expeditions-highlights-2027-28-arctic-sailings/"
+    },
+    {
+      "d": "2026-12-23",
       "co": "silversea",
       "title": "Silver Dawn: Five Years of Luxury Cruising",
       "cat": "行业动态",
@@ -2306,37 +2336,7 @@
       "desc": "弗拉迪斯拉夫·萨维利耶夫 (Vladislav Saveliev) 的任命正值这位极地探险专家建造新的探险船并扩大其全球业务之际。",
       "src": "seatrade-cruise.com",
       "url": "https://www.seatrade-cruise.com/people-opinions/poseidon-expeditions-names-vladislav-saveliev-uk-business-development-head"
-    },
-    {
-      "d": "2026-11-02",
-      "co": "antarctica21",
-      "title": "Magellan Discoverer En Route to Punta Arenas Ahead of Nov. 6 Christening",
-      "cat": "航线",
-      "imp": "med",
-      "desc": "离开位于智利瓦尔迪维亚的 ASENAV 造船厂后，Antarctica21 即将推出的混合动力极地探险船麦哲伦发现者号正在前往蓬塔阿雷纳斯。根据",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/11/magellan-discoverer-en-route-to-punta-arenas-ahead-of-nov6-christening/"
-    },
-    {
-      "d": "2026-11-02",
-      "co": "hapag_lloyd",
-      "title": "Europa 2 Suites 于 2027 年新加坡干船坞焕然一新",
-      "cat": "促销",
-      "imp": "med",
-      "desc": "赫伯罗特邮轮公司 (Hapag-Lloyd Cruises) 曾透露，欧洲 2 号 (Europa 2) 将于 2027 年初进入干船坞后，船上约 250 间套房将是什么样子。正如之前报道的那样，欧洲 2 号 (Europa 2) 计划于 2027 年初进入干船坞。",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/11/europa-2-suites-getting-a-new-look-in-2027-singapore-drydock/"
-    },
-    {
-      "d": "2026-11-02",
-      "co": "lindblad",
-      "title": "国家地理-林布拉德在 2028-29 年新增拉丁美洲和埃及",
-      "cat": "纪录",
-      "imp": "high",
-      "desc": "国家地理-林布拉德探险队宣布了 2028-29 年部署的第二部分航程。在8月份公布的第一部分的基础上，新发布的行程进一步扩展",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/11/national-geographic-lindblad-adds-latin-america-egypt-for-2028-29/"
     }
   ],
-  "updated": "2026-12-23T05:30:37"
+  "updated": "2026-12-23T18:51:16"
 }
