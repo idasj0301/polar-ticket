@@ -1338,6 +1338,16 @@
   ],
   "news": [
     {
+      "d": "2027-01-01",
+      "co": "unknown",
+      "title": "Pacific World Sets Sail on Peace Boat’s 125th World Voyage",
+      "cat": "航线",
+      "imp": "med",
+      "desc": "The Pacific World recently sailed from the Port of Yokohama, Japan, for Peace Boat’s 125th Global Voyage. Spanning Asia, Africa, Europe, Central and S",
+      "src": "cruiseindustrynews.com",
+      "url": "https://cruiseindustrynews.com/cruise-news/2027/01/pacific-world-sets-sail-on-peace-boats-125th-world-voyage/"
+    },
+    {
       "d": "2026-12-29",
       "co": "seabourn",
       "title": "世邦安可号 (Seabourn Encore) 迎来服务十年",
@@ -2326,17 +2336,7 @@
       "desc": "Lindblad Expeditions 首席执行官 Natalya Leahy 周二在该公司第三季度财报电话会议上表示，该公司即将敲定向其船队添加船舶的计划，但她要求投资者再等一会儿",
       "src": "cruiseindustrynews.com",
       "url": "https://cruiseindustrynews.com/cruise-news/2026/11/lindblad-nearing-fleet-expansion-deal/"
-    },
-    {
-      "d": "2026-11-03",
-      "co": "lindblad",
-      "title": "Lindblad Expeditions 报告 2026 年第三季度业绩",
-      "cat": "行业动态",
-      "imp": "med",
-      "desc": "Lindblad Expeditions 公布了截至 2026 年 9 月 30 日的第三季度财务业绩。首席执行官 Natalya Leahy 表示：“这对我们来说是一个令人兴奋的季度！随着",
-      "src": "cruiseindustrynews.com",
-      "url": "https://cruiseindustrynews.com/cruise-news/2026/11/lindblad-expeditions-reports-2026-q3-results/"
     }
   ],
-  "updated": "2027-01-01T06:04:29"
+  "updated": "2027-01-01T19:38:31"
 }
